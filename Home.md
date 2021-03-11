@@ -1,21 +1,21 @@
-* Commande git
+*Commande git
 
-** Récupérer le repository 
+**Récupérer le repository 
 git clone https://github.com/MelvinC9/formation-git.git
 
-** Déplacer dans le dossier
+**Déplacer dans le dossier
 cd formation-git (nom du dossier)
 
-** Etat des modifications du dossier
+**Etat des modifications du dossier
 git status
 
-** Ajout en mémoire des fichiers
+**Ajout en mémoire des fichiers
 git add .
 
 
-** Pré envoi des modifications
+**Pré envoi des modifications
 git commit -m "Mon premier commit"
 
-** Envoi 
+**Envoi 
 git push
 
