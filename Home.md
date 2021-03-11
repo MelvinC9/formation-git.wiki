@@ -16,6 +16,9 @@ git add .
 ## Pré envoi des modifications
 git commit -m "Mon premier commit"
 
+## Annuler
+git checkout -- nom du fichier .
+
 ## Envoi 
 git push
 
