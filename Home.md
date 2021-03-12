@@ -17,8 +17,21 @@ git add .
 git commit -m "Mon premier commit"
 
 ## Annuler
-git checkout -- nom du fichier .
+git checkout -- .
 
 ## Envoi 
 git push
+
+## Créer un branche
+git checkout -b nom_de_la_branche
+
+## Synchroniser la branche master
+git checkout master
+git fetch
+git pull
+
+## Synchroniser la branche master sur une autre branche
+git merge master
+git push
+
 
